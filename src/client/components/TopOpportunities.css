@@ -1,0 +1,165 @@
+/* Top Opportunities Component Styles */
+.top-opportunities {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e2e8f0;
+  padding: 20px;
+  height: fit-content;
+}
+
+.opportunities-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.opportunities-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.opportunity-item {
+  padding: 16px;
+  border-radius: 8px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.opportunity-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.opportunity-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.source-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.source-number {
+  font-weight: 700;
+  color: #1e293b;
+  font-size: 1rem;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.action-type {
+  font-size: 0.85rem;
+  color: #475569;
+  background: #e2e8f0;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.carbon-impact {
+  text-align: right;
+  margin-left: 12px;
+}
+
+.impact-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.carbon-impact.positive .impact-value {
+  color: #059669;
+  background: #d1fae5;
+}
+
+.carbon-impact.negative .impact-value {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.ai-insight {
+  background: linear-gradient(135deg, #ede9fe, #ddd6fe);
+  border: 1px solid #c4b5fd;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.insight-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #5b21b6;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.insight-text {
+  font-size: 0.9rem;
+  color: #374151;
+  line-height: 1.4;
+  font-style: italic;
+}
+
+.loading,
+.error,
+.no-data {
+  text-align: center;
+  padding: 40px 20px;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.error {
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+}
+
+.no-data {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  color: #475569;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .opportunity-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .carbon-impact {
+    text-align: left;
+    margin-left: 0;
+  }
+  
+  .source-number {
+    font-size: 0.95rem;
+  }
+  
+  .action-type {
+    font-size: 0.8rem;
+  }
+  
+  .impact-value {
+    font-size: 1rem;
+  }
+  
+  .insight-text {
+    font-size: 0.85rem;
+  }
+}
